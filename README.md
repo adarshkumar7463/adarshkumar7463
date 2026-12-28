@@ -3,8 +3,8 @@
 # Hi 👋, I'm Adarsh Kumar
 ### Software Developer & AI Engineer (GenAI & Agentic AI) • DBA Executive • IT Trainer
 
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![Email](https://shields.io)](mailto:kradarsh52@gmail.com)
+<!-- [![LinkedIn](https://shields.io)](https://linkedin.com)
+[![Email](https://shields.io)](mailto:kradarsh52@gmail.com) -->
 
 📍 **Navi Mumbai, India** | 💼 **CMS Marshall Ltd. (SBI GITC)** | 🔗 **[LinkedIn](https://linkedin.com)** | ✉️ **kradarsh52@gmail.com**
 
